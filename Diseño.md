@@ -84,3 +84,4 @@ Los atributos prioritarios son la seguridad, escalabilidad, disponibilidad, inte
 ![Priorización](https://github.com/davig3t3/DocumentacionApipet/assets/38923604/f937b4c8-1d75-426b-bf9c-b0b7b87d52a1)
 
 
+

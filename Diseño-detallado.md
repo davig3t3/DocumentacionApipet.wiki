@@ -1,1 +1,4 @@
 # Vista funcional
+
+## Event storming
+

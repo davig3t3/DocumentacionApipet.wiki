@@ -13,6 +13,11 @@ Para tener una mejor vista del event storming dar click derecho y luego abrir im
 ![Modelo dominio drawio](https://github.com/davig3t3/DocumentacionApipet/assets/100449893/39df8a1a-674e-4923-b017-32180fda2b21)
 
 ### Modelo enriquecido
+
+Para una mejor comprensión del modelo enriquecido visite los datos simulados
+
+[Datos simulados.xlsx](https://github.com/davig3t3/DocumentacionApipet/files/11627592/Datos.simulados.xlsx)
+
 #### Dueño
 ![image](https://github.com/davig3t3/DocumentacionApipet/assets/100449893/a9162a43-097c-4e76-ac76-cf06dc45036b)
 #### Mascota

@@ -270,7 +270,7 @@ Implementación de recordatorios personalizados con opciones de anticipación.
 
 * Historial de recordatorios: Mantener un historial de los recordatorios enviados al usuario, para que pueda consultarlos en cualquier momento. Esto ayudará al usuario a realizar un seguimiento de las fechas importantes y verificar si se han tomado las medidas necesarias.
 
-[para saber mas al respecto ingrese aquí y descarga el mini-QAW:](https://github.com/davig3t3/DocumentacionApipet/blob/main/Entregables/Dise%C3%B1o/Restricciones%20del%20dise%C3%B1o/Mini%20QAW%20-%20Apipet.xlsx)
+[para saber mas al respecto ingrese aquí y descarga el mini-QAW:](https://github.com/davig3t3/DocumentacionApipet/raw/main/Entregables/Dise%C3%B1o/Restricciones%20del%20dise%C3%B1o/Mini%20QAW%20-%20Apipet.xlsx)
 
 
 ## Funcionalidades criticas

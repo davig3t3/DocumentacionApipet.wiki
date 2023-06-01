@@ -48,3 +48,39 @@ Hola! ¿Estás cansado de sentir que no tienes suficiente información sobre có
 ### CAR-000010
 
 ![image](https://github.com/davig3t3/DocumentacionApipet/assets/38923604/e62f0c2a-fc4a-4d68-8026-7f489915f8ed)
+
+## Mapa de empatía
+
+![Mapa de Empatía](https://github.com/davig3t3/DocumentacionApipet/assets/38923604/c0d11bbc-b93a-47d6-afc9-7a946877fb24)
+
+**Justificación:**
+
+Seguridad: Este atributo tiene una puntuación de 3 y una votación de 5, lo que indica una alta importancia por parte del dueño y el administrador del sistema. Además, tiene el mayor total de puntos (8) y el mayor total de votación (2). Esto sugiere que la seguridad es un aspecto crítico para el sistema. Su ponderación es del 10% y su votación representa el 11% del total.
+
+Escalabilidad: Con una puntuación y votación de 5, la escalabilidad también es altamente valorada tanto por el dueño como por el administrador del sistema. Tiene un total de puntos de 10 y un total de votación de 2, lo que indica su importancia. Su ponderación es del 12% y su votación representa el 11% del total.
+
+Rendimiento: Aunque tiene una puntuación de 2, el rendimiento es considerado relevante por el dueño del sistema con una votación de 4. Sin embargo, su baja votación total de 1 indica que no es tan crucial para el administrador del sistema. Tiene un total de puntos de 6 y su ponderación es del 7%, mientras que su votación representa el 6% del total.
+
+Disponibilidad: Con una puntuación y votación de 4, la disponibilidad es considerada importante tanto por el dueño como por el administrador del sistema. Tiene un total de puntos de 9 y un total de votación de 2, indicando su relevancia. Su ponderación es del 11% y su votación representa el 11% del total.
+
+Flexibilidad: Este atributo tiene una puntuación y votación de 4, lo que indica que tanto el dueño como el administrador del sistema lo consideran relevante. Tiene un total de puntos de 8 y un total de votación de 2. Su ponderación es del 10% y su votación representa el 11% del total.
+
+Accesibilidad: Con una puntuación y votación de 4, la accesibilidad también es considerada importante por el dueño y el administrador del sistema. Tiene un total de puntos de 8 y un total de votación de 2. Su ponderación es del 10% y su votación representa el 11% del total.
+
+Internacionalización: Aunque tiene una puntuación de 1, la internacionalización no es valorada por el dueño del sistema con una votación de 3. Su baja votación total de 1 indica que no es una prioridad para el administrador del sistema. Tiene un total de puntos de 4 y su ponderación es del 5%, mientras que su votación representa el 6% del total.
+
+Interoperabilidad: Con una puntuación y votación de 5, la interoperabilidad es considerada relevante tanto por el dueño como por el administrador del sistema. Tiene un total de puntos de 10 y un total de votación de 2, lo que indica su importancia. Su ponderación es del 12% y su votación representa el 11% del total.
+
+Usabilidad: Con una puntuación y votación de 4, la usabilidad es considerada importante tanto por el dueño como por el administrador del sistema. Tiene un total de puntos de 9 y un total de votación de 2. Su ponderación es del 11% y su votación representa el 11% del total.
+
+Capacidad para ser administrado: Aunque tiene una puntuación de 5 por parte del dueño, el administrador del sistema le otorga una baja votación de 2. Su baja votación total de 1 indica que no es considerado crítico por el administrador del sistema. Tiene un total de puntos de 7 y su ponderación es del 8%, mientras que su votación representa el 6% del total.
+
+Capacidad: Con una puntuación de 2 y una votación de 3, la capacidad no es valorada como prioritaria por el dueño del sistema. Sin embargo, su baja votación total de 1 indica que es considerada relevante por el administrador del sistema. Tiene un total de puntos de 5 y su ponderación es del 6%, mientras que su votación representa el 6% del total.
+
+Los atributos prioritarios son la seguridad, escalabilidad, disponibilidad, interoperabilidad y usabilidad. Estos atributos tienen puntuaciones y votaciones altas, así como un mayor total de puntos y total de votación. Por lo tanto, se recomendaría enfocar los esfuerzos de desarrollo y recursos en garantizar la seguridad, escalabilidad, disponibilidad, interoperabilidad y usabilidad del aplicativo.
+
+## Priorización
+
+![Priorización](https://github.com/davig3t3/DocumentacionApipet/assets/38923604/f937b4c8-1d75-426b-bf9c-b0b7b87d52a1)
+
+

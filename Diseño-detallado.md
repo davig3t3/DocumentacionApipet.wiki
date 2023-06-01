@@ -37,4 +37,16 @@ Para tener una mejor vista del event storming dar click derecho y luego abrir im
 ![image](https://github.com/davig3t3/DocumentacionApipet/assets/100449893/98969560-fa62-4303-b7a9-9df8d2a32796)
 #### Tipo lugar
 ![image](https://github.com/davig3t3/DocumentacionApipet/assets/100449893/a8d37444-789f-489b-9e80-50c33a5d8615)
-#### Horario
+
+## Diagramas de actividades 
+
+### Registrar una mascota 
+
+![Diagrama de actividades drawio](https://github.com/davig3t3/DocumentacionApipet/assets/100449893/4ceb96cb-ecf6-418d-bd46-0054f4a06ebb)
+
+## Diagrama de estado
+
+### Registro de un cuidado
+
+![Diagrama de estados drawio](https://github.com/davig3t3/DocumentacionApipet/assets/100449893/ecc2f885-7eed-47ec-89c2-66ae32b1ba41)
+

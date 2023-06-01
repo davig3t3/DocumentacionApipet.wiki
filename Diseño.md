@@ -7,7 +7,7 @@ Hola! ¿Estás cansado de sentir que no tienes suficiente información sobre có
 
 # Restricciones del diseño
 
-## atributos de calidad
+## Atributos de calidad
 
 ### CAR-00001
 

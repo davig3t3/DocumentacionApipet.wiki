@@ -89,41 +89,186 @@ Los atributos prioritarios son la seguridad, escalabilidad, disponibilidad, inte
 
 **táctica:**
 
+Implementación de un proceso de autenticación de usuarios basado en dos factores.
+
+**estrategias:**
+
+* Utilizar autenticación basada en contraseñas seguras: Establecer requisitos para las contraseñas de los usuarios, como una longitud mínima, combinación de letras mayúsculas y minúsculas, números y caracteres especiales. Además, se debe implementar una política de cambio periódico de contraseñas para garantizar la seguridad a largo plazo.
+
+* Implementar la autenticación de dos factores (2FA): Además de la contraseña, se debe requerir un segundo factor de autenticación, como un código generado por una aplicación de autenticación en el teléfono móvil del usuario o el envío de un código a través de SMS. Esto proporciona una capa adicional de seguridad al requerir algo que el usuario sabe (contraseña) y algo que el usuario posee (teléfono móvil).
+
+* Utilizar un protocolo seguro de comunicación: Asegurarse de que la comunicación entre el cliente y el servidor sea cifrada mediante el uso de protocolos seguros como HTTPS. Esto garantiza que los datos de autenticación se transmitan de manera segura y no sean interceptados o manipulados por atacantes.
+
 ### CAR-00002
 
 **táctica:**
+
+Implementación de un proceso intuitivo y eficiente de registro de mascotas en la aplicación.
+
+**estrategia:**
+
+* Diseñar una interfaz de usuario intuitiva: Crear una interfaz de usuario amigable y fácil de usar que guíe a los usuarios a través del proceso de registro de mascotas de manera clara y comprensible. Utilizar etiquetas claras y campos de entrada adecuados para cada tipo de información requerida.
+
+![68747470733a2f2f692e696d6775722e636f6d2f513952757a31702e706e67](https://github.com/davig3t3/DocumentacionApipet/assets/38923604/6903bd2f-af8c-4ea2-9e4d-b32675196f9f)
+
+
+* Simplificar el proceso de registro: Minimizar la cantidad de pasos y la cantidad de información requerida durante el registro de mascotas. Solicitar solo los datos esenciales y relevantes para el cuidado y seguimiento de la salud de la mascota, evitando solicitar información innecesaria que pueda desalentar a los usuarios a completar el proceso.
+
+* Validar la información ingresada: Implementar mecanismos de validación en tiempo real para asegurarse de que la información proporcionada por los usuarios sea válida y esté en el formato correcto. Mostrar mensajes de error claros y descriptivos en caso de que se ingresen datos incorrectos o faltantes.
+
+* Proporcionar sugerencias y autocompletar: Utilizar tecnologías como la autocompletar y sugerencias inteligentes para agilizar el proceso de registro. Por ejemplo, al ingresar la especie y raza de la mascota, se pueden proporcionar opciones sugeridas en función de las entradas anteriores o utilizando bases de datos de razas reconocidas.
+
+
 
 ### CAR-00003
 
 **táctica:**
 
+Implementación de un sistema de recordatorios automatizados para los cuidados de las mascotas.
+
+**estrategias:**
+
+* Crear una interfaz de programación de recordatorios intuitiva: Diseñar una interfaz de usuario clara y fácil de usar que permita a los usuarios programar los recordatorios de cuidado para cada una de sus mascotas. Utilizar un calendario o una lista de tareas para mostrar los recordatorios programados y facilitar su gestión.
+
+* Personalizar los recordatorios según las necesidades de cada mascota: Permitir a los usuarios especificar los cuidados específicos requeridos para cada mascota, como alimentación, administración de medicamentos, baño, cepillado, visitas al veterinario, entre otros. Proporcionar opciones de selección predefinidas y permitir la posibilidad de añadir cuidados personalizados.
+
+* Establecer tiempos recomendados para los recordatorios: Ofrecer recomendaciones generales sobre la frecuencia y el momento adecuado para realizar cada cuidado específico, basándose en la información proporcionada por expertos veterinarios. Esto ayudará a los usuarios a establecer recordatorios coherentes con las necesidades de sus mascotas.
+
+* Enviar notificaciones y recordatorios automáticos: Configurar el sistema para enviar notificaciones automáticas a los usuarios en los momentos programados para cada cuidado de la mascota. Estas notificaciones pueden ser enviadas a través de la aplicación, mensajes de texto o correos electrónicos, según las preferencias del usuario.
+
+* Habilitar la opción de confirmación y registro de cumplimiento: Permitir que los usuarios confirmen la realización de cada cuidado programado y registren la información correspondiente en la aplicación. Esto ayudará a llevar un seguimiento de los cuidados realizados y proporcionará una visión general del historial de cuidados de cada mascota.
+
 ### CAR-00004
 
 **táctica:**
+
+Implementación de una funcionalidad de visualización de mapas interactivos con ubicaciones relevantes para los usuarios.
+
+**estrategias:**
+
+* Integrar un proveedor de mapas confiable: Utilizar servicios de mapas confiables, como Google Maps o Mapbox, para obtener datos de mapas precisos y actualizados. Estos proveedores ofrecen una amplia cobertura geográfica y herramientas de visualización interactivas.
+
+* Mostrar marcadores y etiquetas de ubicación: Colocar marcadores en el mapa para representar las ubicaciones relevantes para los usuarios, como clínicas veterinarias, tiendas de mascotas y parques para perros. Utilizar etiquetas claras y descriptivas para que los usuarios puedan identificar rápidamente cada ubicación.
+
+* Proporcionar categorías y filtros de búsqueda: Agrupar las ubicaciones en categorías, como veterinarias, tiendas, parques, etc., y permitir a los usuarios filtrar los resultados según sus necesidades. Esto facilitará la búsqueda de lugares específicos y mejorará la experiencia de los usuarios al encontrar servicios para sus mascotas.
+
+* Ofrecer información detallada de las ubicaciones: Al hacer clic en un marcador, mostrar información relevante sobre la ubicación, como el nombre, la dirección, el número de teléfono y las horas de atención. También se pueden incluir reseñas y calificaciones de otros usuarios para ayudar a los usuarios a tomar decisiones informadas.
+
+* Habilitar funciones de búsqueda y navegación: Permitir a los usuarios buscar direcciones específicas o puntos de interés en el mapa. Integrar funciones de autocompletar para facilitar la entrada de direcciones. Además, proporcionar indicaciones precisas y en tiempo real para llegar a un lugar de interés, utilizando servicios de enrutamiento y navegación.
+
+* Permitir interacción con el mapa: Permitir a los usuarios explorar y navegar por el mapa de forma interactiva, como hacer zoom, desplazarse y cambiar la vista entre mapa y satélite. Esto permitirá una experiencia personalizada y facilitará la comprensión de la ubicación de los lugares de interés.
 
 ### CAR-00005
 
 **táctica:**
 
+Implementación de una funcionalidad de registro de lugares de interés por parte de los administradores y dueños de establecimientos, y su integración en la funcionalidad de visualización de mapas.
+
+**estrategias:**
+
+* Crear un formulario de registro intuitivo: Diseñar un formulario de registro que permita a los administradores y dueños de establecimientos ingresar la información relevante de los lugares de interés, como el nombre, la ubicación, los horarios de atención y los servicios ofrecidos. Hacer el formulario fácil de usar, con campos claros y opciones descriptivas.
+
+* Verificación de información y aprobación: Establecer un proceso de verificación y aprobación por parte de los administradores del sistema antes de que los lugares de interés se hagan disponibles para los usuarios. Esto garantizará la calidad y relevancia de los lugares registrados.
+
+* Integrar geolocalización: Utilizar servicios de geolocalización para capturar automáticamente la ubicación de los lugares de interés durante el registro. Esto facilitará la colocación precisa de los marcadores en el mapa y asegurará que los usuarios puedan encontrarlos con precisión.
+
+* Habilitar carga de imágenes: Permitir a los administradores y dueños de establecimientos cargar imágenes representativas de los lugares de interés. Esto ayudará a los usuarios a tener una mejor idea de cómo es el lugar y qué pueden esperar.
+
+* Proporcionar categorías y etiquetas: Establecer categorías y etiquetas predefinidas para clasificar los lugares de interés registrados, como centros de adopción, centros comerciales, clínicas veterinarias, etc. Esto facilitará la búsqueda y filtrado de los lugares para los usuarios.
+
+* Permitir actualización de información: Brindar a los administradores y dueños de establecimientos la posibilidad de actualizar la información de los lugares de interés registrados, como cambios en la dirección, horarios de atención o servicios ofrecidos. Esto garantizará que la información se mantenga actualizada y precisa.
+
+* Integración con la funcionalidad de visualización de mapas: Una vez que los lugares de interés sean aprobados, mostrarlos automáticamente en la funcionalidad de visualización de mapas, con marcadores y etiquetas correspondientes. Asegurarse de que los usuarios puedan identificar y acceder a estos lugares de interés fácilmente desde el mapa.
+
+* Implementar un sistema de notificaciones para los administradores: Configurar notificaciones automáticas para informar a los administradores sobre nuevos registros de lugares de interés o actualizaciones realizadas. Esto les permitirá mantenerse al tanto de los cambios y tomar acciones necesarias.
+
 ### CAR-00006
 
 **táctica:**
+
+Implementación de una arquitectura escalable y una base de datos optimizada para manejar un crecimiento exponencial de usuarios y mascotas.
+
+**estrategias:**
+
+* Utilizar una arquitectura en la nube: Adoptar una arquitectura basada en la nube, como la computación en la nube y los servicios de almacenamiento escalable, para permitir una escalabilidad fácil y rápida en respuesta al crecimiento de usuarios y mascotas registradas. Esto garantizará que el sistema pueda expandirse según sea necesario sin interrupciones en el servicio.
+
+* Diseñar una estructura de base de datos eficiente: Planificar y diseñar una base de datos optimizada para manejar grandes volúmenes de datos. Utilizar índices adecuados, particionamiento de datos y técnicas de optimización de consultas para garantizar un acceso rápido y eficiente a los datos.
+
+* Utilizar servicios de escalado automático: Configurar servicios de escalado automático en la nube, como autoescalado y balanceo de carga, para adaptarse automáticamente al crecimiento de usuarios y mascotas. Esto permitirá agregar recursos adicionales de forma automática cuando sea necesario para mantener un rendimiento óptimo y una experiencia de usuario fluida.
+
+* Implementar técnicas de monitoreo y alerta: Configurar herramientas de monitoreo y alerta para supervisar el rendimiento y la capacidad del sistema en tiempo real. Esto permitirá detectar problemas de rendimiento o cuellos de botella de manera proactiva y tomar medidas para resolverlos antes de que afecten a los usuarios.
 
 ### CAR-00007
 
 **táctica:**
 
+Implementación de un sistema de envío de correo electrónico de bienvenida y una página de confirmación para autenticar la identidad del usuario.
+
+**estrategias:**
+
+* Configurar un servicio de envío de correo electrónico: Utilizar un servicio confiable de envío de correo electrónico, como SendGrid o Mailgun, para enviar los correos electrónicos de bienvenida a los usuarios registrados. Configurar las credenciales necesarias y asegurarse de que el servicio esté correctamente integrado con la aplicación.
+
+* Diseñar un correo electrónico de bienvenida personalizado: Crear un correo electrónico de bienvenida atractivo y personalizado que proporcione instrucciones claras al usuario sobre el siguiente paso para confirmar y autenticar su identidad. Incluir un enlace único y seguro que redirija al usuario a la página de confirmación.
+
+* Desarrollar una página de confirmación intuitiva: Diseñar una página de confirmación en la aplicación que sea fácil de usar y proporcione una experiencia de usuario intuitiva. Solicitar la información adicional necesaria, como la dirección de correo electrónico y la contraseña, de manera clara y concisa.
+
+* Implementar un mecanismo de generación de enlaces seguros: Desarrollar un mecanismo seguro para generar enlaces únicos y aleatorios en los correos electrónicos de bienvenida. Utilizar técnicas criptográficas, como tokens de seguridad o firmas digitales, para garantizar la autenticidad e integridad de los enlaces generados.
+
+* Validar y autenticar la identidad del usuario: En la página de confirmación, validar y autenticar la identidad del usuario mediante la verificación de la información ingresada, como la dirección de correo electrónico y la contraseña. Utilizar técnicas de cifrado y almacenamiento seguro de contraseñas para proteger la información confidencial del usuario.
+
+* Enviar notificaciones de confirmación exitosa: Después de que el usuario haya completado exitosamente el proceso de confirmación, enviar una notificación por correo electrónico para informarle que su identidad ha sido verificada y que ahora puede acceder plenamente a la aplicación. Proporcionar instrucciones adicionales, si es necesario, sobre cómo comenzar a utilizar la aplicación de manera efectiva.
+
 ### CAR-00008
 
 **táctica:**
+
+Implementación de la autenticación de terceros para permitir a los usuarios registrarse en la aplicación utilizando sus cuentas de redes sociales.
+
+**estrategias:**
+
+* Integración con API de autenticación de terceros: Utilizar las API proporcionadas por plataformas de redes sociales, como Google, Facebook y Twitter, para permitir a los usuarios registrarse utilizando sus cuentas existentes. Configurar las credenciales y la configuración necesaria para la autenticación social.
+
+* Proporcionar opciones de inicio de sesión social: En la página de registro, incluir botones o enlaces que permitan a los usuarios seleccionar su proveedor de redes sociales preferido y continuar con la autenticación. Mostrar los logotipos o nombres de las plataformas de redes sociales para facilitar la elección.
 
 ### CAR-00009
 
 **táctica:**
 
+Implementación de información personalizada basada en la raza de la mascota.
+
+* Base de datos de razas de mascotas: Crear y mantener una base de datos actualizada de razas de mascotas, que incluya información detallada sobre cada raza, como su origen, características físicas, temperamento, requisitos de cuidado y necesidades especiales. Esto puede incluir datos sobre la dieta recomendada, nivel de actividad física, necesidades de atención médica, comportamiento típico, entre otros.
+
+* Interfaz de ingreso de raza de mascota: En la aplicación, proporcionar una interfaz intuitiva donde los usuarios puedan seleccionar o buscar la raza de su mascota. Esto puede ser a través de un menú desplegable, una barra de búsqueda o una lista organizada alfabéticamente. Asegurarse de incluir una amplia variedad de razas populares y permitir la opción de "otra" para razas menos comunes.
+
+* Asociar información específica a cada raza: Vincular la información detallada de cada raza en la base de datos con la selección realizada por el usuario. Al seleccionar una raza específica, la aplicación accederá a la información asociada a esa raza y la presentará al usuario de manera clara y concisa.
+
+* Recomendaciones personalizadas: Utilizar la información de la raza de la mascota para generar recomendaciones personalizadas para el usuario. Estas recomendaciones pueden incluir consejos de cuidado, pautas de alimentación, actividades físicas recomendadas, necesidades de aseo y atención médica preventiva específicas para esa raza. Asegurarse de presentar la información de manera fácilmente comprensible y accesible para el usuario.
+
+* Notificaciones y recordatorios: Utilizar la información de la raza de la mascota para enviar notificaciones y recordatorios oportunos al usuario sobre citas veterinarias, vacunas, desparasitaciones y otras necesidades específicas de su mascota. Esto ayudará al usuario a mantenerse al día con los cuidados necesarios y garantizará la salud y el bienestar de su mascota.
+
 ### CAR-000010
 
 **táctica:**
+
+Implementación de recordatorios personalizados con opciones de anticipación.
+
+**estrategias:**
+
+* Configuración de anticipación: Proporcionar al usuario una opción en la configuración de la aplicación para seleccionar la cantidad de días de anticipación que desea recibir un recordatorio especial antes de una fecha importante. Esto puede ser a través de un menú desplegable o una opción de configuración específica para recordatorios.
+
+* Opciones de anticipación: Ofrecer diferentes opciones de anticipación para que el usuario elija, como 1, 3 o 5 días antes de la fecha en cuestión. Asegurarse de que estas opciones sean claras y fáciles de entender para el usuario.
+
+* Algoritmo de programación de recordatorios: Implementar un algoritmo en la aplicación que calcule la fecha y hora exactas en las que se deben enviar los recordatorios, basándose en la fecha de la ocasión especial y la anticipación seleccionada por el usuario. Este algoritmo garantizará que los recordatorios se envíen de manera precisa y oportuna.
+
+* Personalización de los recordatorios: Permitir al usuario personalizar el contenido de los recordatorios, incluyendo el nombre de la mascota, la fecha y el tipo de evento. Esto permitirá que los recordatorios sean más personalizados y relevantes para el usuario.
+
+* Múltiples eventos de recordatorio: Permitir al usuario configurar múltiples eventos de recordatorio para diferentes ocasiones importantes relacionadas con su mascota. Esto puede incluir cumpleaños, eventos de vacunación, citas con el veterinario, entre otros.
+
+* Notificaciones push y/o correos electrónicos: Utilizar notificaciones push en la aplicación móvil y/o enviar correos electrónicos al usuario para enviar los recordatorios. Esto garantizará que el usuario reciba los recordatorios de manera efectiva, incluso si no está activamente utilizando la aplicación en ese momento.
+
+* Confirmación y ajuste de recordatorios: Permitir al usuario confirmar o ajustar los recordatorios antes de su envío. Esto dará al usuario la oportunidad de revisar y verificar los detalles de los recordatorios, y hacer cambios si es necesario.
+
+* Historial de recordatorios: Mantener un historial de los recordatorios enviados al usuario, para que pueda consultarlos en cualquier momento. Esto ayudará al usuario a realizar un seguimiento de las fechas importantes y verificar si se han tomado las medidas necesarias.
 
 ## Funcionalidades criticas
 

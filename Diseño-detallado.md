@@ -50,3 +50,37 @@ Para tener una mejor vista del event storming dar click derecho y luego abrir im
 
 ![Diagrama de estados drawio](https://github.com/davig3t3/DocumentacionApipet/assets/100449893/ecc2f885-7eed-47ec-89c2-66ae32b1ba41)
 
+# Vista logica
+
+## Diagrama de clases
+
+![Diagrama de clases drawio](https://github.com/davig3t3/DocumentacionApipet/assets/100449893/06cf642a-45af-4120-bcf7-41be9fb4ff13)
+
+## Diagrama de objetos
+
+![Diagrama de objetos drawio](https://github.com/davig3t3/DocumentacionApipet/assets/100449893/07730be2-f34d-421c-9c58-5baaa32756cb)
+
+## Modelo de datos SQL / MER
+
+![image](https://github.com/davig3t3/DocumentacionApipet/assets/100449893/4feaa13e-51bb-4491-9e5e-818870fccc4e)
+
+# Vista implementacion
+
+## Diagrama de componentes
+
+![Diagrama de componentes-Apipet drawio](https://github.com/davig3t3/DocumentacionApipet/assets/100449893/efd8b58b-e366-40cf-ad12-fc2e5e552c06)
+
+## Diagrama de paquetes 
+
+![Diagrama de paquetes drawio](https://github.com/davig3t3/DocumentacionApipet/assets/100449893/d590a744-90e3-4b8b-8e04-42b2ff35d5b9)
+
+# Vista de procesos
+
+## Diagrama de secuencia
+
+![Diagrama de secuencia registrar mascota frontend drawio](https://github.com/davig3t3/DocumentacionApipet/assets/100449893/26f4a071-ca30-4bf4-96df-b31f82ce8411)
+
+## Diagrama de colaboraciones 
+
+![Diagrama de colaboracion backend drawio](https://github.com/davig3t3/DocumentacionApipet/assets/100449893/8533e06f-9a8f-4703-9d74-47571b5052e2)
+
